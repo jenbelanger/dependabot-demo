@@ -10,6 +10,6 @@
 	"devDependencies": {
 		"eslint": "7.0.0",
 		"jest": "^20.0.0",
-		"vite": "^6.0.0"
+		"vite": "^6.4.6"
 	}
 }
